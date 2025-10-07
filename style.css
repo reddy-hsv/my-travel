@@ -1,0 +1,52 @@
+/* Global Reset
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{color:#333;line-height:1.6}
+.container{max-width:1200px;margin:auto;padding:0 20px}
+
+header{background:#1a6fc4;color:#fff;padding:15px 0;position:sticky;top:0;z-index:100}
+.header-content{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:26px;font-weight:bold;display:flex;align-items:center}
+nav ul{display:flex;list-style:none}
+nav ul li{margin-left:20px}
+nav ul li a{color:#fff;text-decoration:none;font-weight:500;position:relative}
+nav ul li a:hover::after, nav ul li a.active::after{width:100%}
+nav ul li a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:2px;background:#ffde59;transition:0.3s}
+
+.hero{color:#fff;padding:100px 0;text-align:center;background-size:cover;background-position:center}
+.hero.small{padding:70px 0}
+
+.section{padding:60px 0}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:32px;color:#1a6fc4}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,0.1);transition:transform 0.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:300px;object-fit:cover}
+.card h3{color:#1a6fc4;margin:10px}
+.card p{padding:0 10px 20px}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.gallery-grid img{width:100%;height:300px;object-fit:cover;border-radius:10px;transition:transform 0.3s}
+.gallery-grid img:hover{transform:scale(1.05)}
+
+.contact-form{display:flex;flex-direction:column;gap:15px}
+.contact-form input,.contact-form textarea{padding:12px;border:1px solid #ccc;border-radius:6px}
+.contact-form button{padding:12px;background:#1a6fc4;color:#fff;border:none;border-radius:6px;cursor:pointer}
+.contact-form button:hover{background:#19a5b0}
+
+footer{background:#1a6fc4;color:#fff;padding:40px 20px}
+.footer-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.footer-content h3{margin-bottom:15px;color:#ffde59}
+.footer-content a{color:#eee;text-decoration:none}
+.footer-content a:hover{color:#ffde59}
+.copyright{text-align:center;padding-top:20px;margin-top:20px;border-top:1px solid rgba(255,255,255,0.2)}
+
+.dest-bg{background:url('https://picsum.photos/id/1018/1200/800') no-repeat center/cover}
+.guides-bg{background:url('https://picsum.photos/id/1015/1200/800') no-repeat center/cover}
+.gallery-bg{background:url('https://picsum.photos/id/1019/1200/800') no-repeat center/cover}
+.contact-bg{background:url('https://picsum.photos/id/1020/1200/800') no-repeat center/cover}
+
+.video-container{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;overflow:hidden}
+.video-container video{min-width:100%;min-height:100%;object-fit:cover}
+.video-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5)} */
