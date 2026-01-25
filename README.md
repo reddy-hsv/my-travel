@@ -85,4 +85,4 @@ You are free to use, modify, and distribute it.
 
 👤 Author
 REDDY
-Student / Front-End Developer
+Student / FULL-STACK Developer
